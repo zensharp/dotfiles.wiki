@@ -1,0 +1,20 @@
+# Installation
+
+```shell
+> wsl --install --distribution Ubuntu
+```
+
+# Uninstallation
+
+```shell
+> wsl --unregister Ubuntu
+```
+
+# Setup
+* Create SSH keys within WSL. Copy the keys to the Windows host home directory.
+* Clone dotfiles to WSL. Create a symlink in the Windows host home directory.
+* Symlink `gitconfig` in the Windows host home directory to `gitconfig` in WSL.
+
+# References
+* [xdg-open-wsl](https://github.com/cpbotha/xdg-open-wsl)
+* [wsl-sudo](https://github.com/Chronial/wsl-sudo)
