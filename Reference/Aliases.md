@@ -1,11 +1,17 @@
 # Shell
 | Alias | Command |
 | --- | --- |
+| c | caddy|
+| dc | docker-compose |
 | g | git |
-| j | autojump |
+| j | zoxide |
 | m | micro |
-| s | spotify |
+| o | open |
+| sp | spotify |
+| ts | tailscale |
 | u | unity |
+| w | wiki |
+| wg | wiki --global |
 
 # Search
 | Alias | Command | Windows | macOS | Linux |
