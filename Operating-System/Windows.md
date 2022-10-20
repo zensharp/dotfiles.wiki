@@ -14,20 +14,6 @@
 1. Disable disk sleeping (?).
 1. Uninstall McAfee.
 
-## Terminal
-1. Install [Windows Terminal Preview](https://www.microsoft.com/store/productId/9N8G5RFZ9XK3).
-    * Change `wt.exe` to launche Windows Terminal Preview at [Settings > Apps > App & features > App exection aliases](ms-settings:appsfeatures)
-1. Install any distribution of Linux.
-1. Restart.
-2. Set WSL version to 1.
-
-```
-> wsl --install -d ubuntu
-> wsl --set-default-version 1
-> wsl --set-version ubunutu 1
-> wsl -lv
-```
-
 # Settings
 | Path | Name | Value |
 | --- | --- | --- |
@@ -45,6 +31,7 @@
 | [Personalization > Taskbar](ms-settings:taskbar) > Taskbar items | Search | Off |
 | [Personalization > Taskbar](ms-settings:taskbar) > Taskbar items | Widgets| Off |
 | [Personalization > Taskbar](ms-settings:taskbar) > Taskbar items | Chat | Off |
+| [Personalization > Colors](ms-settings:personalization-colors) | Accent color | Manual (#5679a4)
 
 # References
 * [Windows Settings URLs](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app)
