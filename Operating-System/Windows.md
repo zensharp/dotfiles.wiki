@@ -14,6 +14,10 @@
 1. Disable disk sleeping (?).
 1. Uninstall McAfee.
 
+## WSL 1
+1. Open an Administrator PowerShell.
+1. Run `wsl --set-version Ubuntu 1` or `wsl --set-default-version 1`.
+
 # Settings
 | Path | Name | Value |
 | --- | --- | --- |
