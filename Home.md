@@ -1,4 +1,4 @@
-[Windows Setup](Windows-Setup) | [MacOS Setup](MacOS-Setup) | [Linux Setup](Linux-Setup)
+[Windows Setup](Windows-Setup)  •  [MacOS Setup](MacOS-Setup)  •  [Linux Setup](Linux-Setup)
 
 # Quick Start
 ```
