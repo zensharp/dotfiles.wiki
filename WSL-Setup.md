@@ -7,7 +7,9 @@
 > wsl --install --distribution Ubuntu
 ```
 
-4. Install [wslu](https://wslutiliti.es/wslu/) manually ([instructions](https://wslutiliti.es/wslu/install.html#ubuntu)).
+4. Open an Administrator PowerShell.
+5. Run `wsl --set-version Ubuntu 1` or `wsl --set-default-version 1`.
+6. Install [wslu](https://wslutiliti.es/wslu/) manually ([instructions](https://wslutiliti.es/wslu/install.html#ubuntu)).
 
 # Uninstallation
 
