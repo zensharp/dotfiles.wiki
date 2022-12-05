@@ -14,10 +14,6 @@
 1. Disable disk sleeping (?).
 1. Uninstall McAfee.
 
-## WSL 1
-1. Open an Administrator PowerShell.
-1. Run `wsl --set-version Ubuntu 1` or `wsl --set-default-version 1`.
-
 # Settings
 | Path | Name | Value |
 | --- | --- | --- |
@@ -36,6 +32,9 @@
 | [Personalization > Taskbar](ms-settings:taskbar) > Taskbar items | Widgets| Off |
 | [Personalization > Taskbar](ms-settings:taskbar) > Taskbar items | Chat | Off |
 | [Personalization > Colors](ms-settings:personalization-colors) | Accent color | Manual (#5679a4)
+
+# See Also
+* [WSL Setup](https://github.com/zensharp/dotfiles/wiki/WSL-Setup)
 
 # References
 * [Windows Settings URLs](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app)
