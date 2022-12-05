@@ -1,8 +1,13 @@
 # Installation
+1. Activate the WSL Feature.
+2. Install WSL.
+3. Install a distrubition.
 
 ```shell
 > wsl --install --distribution Ubuntu
 ```
+
+4. Install [wslu](https://wslutiliti.es/wslu/) manually ([instructions](https://wslutiliti.es/wslu/install.html#ubuntu)).
 
 # Uninstallation
 
