@@ -1,4 +1,8 @@
-# Dotfiles
-* [Windows Setup](https://github.com/zensharp/dotfiles/wiki/Windows-Setup)
-* [MacOS Setup](https://github.com/zensharp/dotfiles/wiki/MacOS-Setup)
-* [Linux Setup](https://github.com/zensharp/dotfiles/wiki/Linux-Setup)
+[Windows Setup](Windows-Setup) | [MacOS Setup](MacOS-Setup) | [Linux Setup](Linux-Setup)
+
+# Quick Start
+```
+$ git clone https://github.com/zensharp/dotfiles
+$ cd dotfiles
+$ ./setup.sh
+```
