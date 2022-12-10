@@ -11,3 +11,6 @@
 # Shell
 * [[Aliases]]
 * [[Colors]]
+
+# Misc
+* [[Fonts]]
